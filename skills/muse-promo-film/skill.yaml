@@ -1,0 +1,5 @@
+name: muse_promo_film
+title: Muse 宣传片
+description: 用户只说做哪里的宣传片，就自己查资料、找特点与风景参考、写一句一镜文案、生成画面、找配乐、去 Fish Audio 配音、剪辑自检并交付成片与封面。
+category: Creation
+include_in_prompt: false
